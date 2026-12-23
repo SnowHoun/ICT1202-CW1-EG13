@@ -15,3 +15,45 @@ specific incorrect input and terminate immediately.
 - Instalment Bound: Must be between 10,000 and 5,000,000 UGX.
 - Time Bound: Days late must be between 0 and 365.
 - Flag Bound: Waiver indicator must strictly be 1 or 0.
+
+ TIME-BAND PENALTY RULES (MUTUALLY EXCLUSIVE)
+The delay is categorized into five distinct bands. A band written 
+as "a to b" is inclusive of both endpoints.
+
+- Band 0 (0 Days Late): 
+  - Penalty Rate: 0%
+  - Trigger: days_late == 0
+
+- Band 1 (1 to 7 Days Late): 
+  - Penalty Rate: 2%
+  - Trigger: days_late >= 1 AND days_late <= 7
+
+- Band 2 (8 to 30 Days Late): 
+  - Penalty Rate: 5%
+  - Trigger: days_late >= 8 AND days_late <= 30
+
+- Band 3 (31 to 90 Days Late): 
+  - Penalty Rate: 10%
+  - Trigger: days_late >= 31 AND days_late <= 90
+
+- Band 4 (91 to 365 Days Late): 
+  - Penalty Rate: 20%
+  - Trigger: days_late >= 91 AND days_late <= 365
+
+
+3. WAIVER POLICY (THE "FIRST LATE PAYMENT" RULE)
+The SACCO encourages prompt repayment while providing leniency for 
+first-time errors.
+- If the member inputs '1' (Yes, first late payment): The entire 
+  calculated penalty is forgiven. The system sets the waived amount 
+  equal to the penalty, and the charged penalty becomes 0.
+- If the member inputs '0' (No, repeat late payment): No forgiveness 
+  is applied. The waived amount is 0, and the full penalty is charged.
+
+
+4. ROUNDING AND CURRENCY RULES
+- All money is calculated in whole Uganda Shillings (UGX).
+- Division for percentages is handled as: (Instalment * Rate) / 100.
+- Because inputs are selected to yield whole numbers, truncation 
+  via integer division (`int`) accurately reflects the required 
+  financial output without needing floating-point variables.
