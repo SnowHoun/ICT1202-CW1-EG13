@@ -1,108 +1,33 @@
+START loan_late_fee_calculator
 
-BEGIN
+Constants and penalty tiers in %
+SET MIN_LOAN = 10000
+SET MAX_LOAN = 5000000
+SET MAX_DAYS = 365
 
-    // DISPLAY PROGRAM INFORMATION
+SET RATE_1_TO_7 = 2
+SET RATE_8_TO_30 = 5
+SET RATE_31_TO_90 = 10
+SET RATE_91_TO_365 = 20
 
-    DISPLAY "SACCO LOAN LATE-REPAYMENT PENALTY CALCULATOR"
-    DISPLAY "Client: Savings and Credit Cooperative (SACCO)"
-    DISPLAY "Group Number: 13 - Evening Cohort"
+OUTPUT "SACCO Loan Late Penalty Calculator - Group G13"
 
+Grab inputs from the user and validate them
+INPUT instalment
+IF instalment < MIN_LOAN OR instalment > MAX_LOAN THEN
+    OUTPUT "Invalid instalment amount"
+    STOP
+END IF
 
-    // INPUT SECTION
+INPUT days_late
+IF days_late < 0 OR days_late > MAX_DAYS THEN
+    OUTPUT "Invalid days late"
+    STOP
+END IF
 
-    INPUT InstalmentDue
-    INPUT DaysLate
-    INPUT FirstLatePayment
-
-
-    // VALIDATE ALL INPUTS
-
-    IF InstalmentDue < 10000 OR InstalmentDue > 5000000 THEN
-
-        DISPLAY "Rejected: Instalment due must be between UGX 10,000 and UGX 5,000,000."
-        STOP
-
-    ELSE IF DaysLate < 0 OR DaysLate > 365 THEN
-
-        DISPLAY "Rejected: Days late must be a whole number from 0 to 365 days."
-        STOP
-
-    ELSE IF FirstLatePayment <> 1 AND FirstLatePayment <> 0 THEN
-
-        DISPLAY "Rejected: Member's first late payment must be 1 or 0."
-        STOP
-
-    ENDIF
-
-
-    // DETERMINE PENALTY RATE
-
-    IF DaysLate = 0 THEN
-
-        PenaltyRate = 0
-
-    ELSE IF DaysLate <= 7 THEN
-
-        PenaltyRate = 2
-
-    ELSE IF DaysLate <= 30 THEN
-
-        PenaltyRate = 5
-
-    ELSE IF DaysLate <= 90 THEN
-
-        PenaltyRate = 10
-
-    ELSE
-
-        PenaltyRate = 20
-
-    ENDIF
-
-
-    // CALCULATE PENALTY BEFORE WAIVER
-
-    PenaltyBeforeWaiver = (InstalmentDue * PenaltyRate) / 100
-
-
-    // APPLY FIRST LATE PAYMENT WAIVER
-
-    IF FirstLatePayment = 1 THEN
-
-        WaivedAmount = PenaltyBeforeWaiver
-        PenaltyCharged = 0
-
-    ELSE
-
-        WaivedAmount = 0
-        PenaltyCharged = PenaltyBeforeWaiver
-
-    ENDIF
-
-
-    // CALCULATE TOTAL AMOUNT DUE
-
-    TotalDue = InstalmentDue + PenaltyCharged
-
-
-    // DISPLAY PAYMENT SLIP
-
-    DISPLAY "=========================================="
-    DISPLAY "              SACCO PAYMENT SLIP"
-    DISPLAY "=========================================="
-
-    DISPLAY "Instalment Due: UGX ", InstalmentDue
-    DISPLAY "Days Late: ", DaysLate
-    DISPLAY "Penalty Rate: ", PenaltyRate, "%"
-    DISPLAY "Penalty Before Waiver: UGX ", PenaltyBeforeWaiver
-    DISPLAY "Amount Waived: UGX ", WaivedAmount
-    DISPLAY "Penalty Charged: UGX ", PenaltyCharged
-
-    DISPLAY "------------------------------------------"
-
-    DISPLAY "TOTAL AMOUNT DUE: UGX ", TotalDue
-
-    DISPLAY "=========================================="
-    DISPLAY "Thank you for using our SACCO service."
-
-END
+1 = first time late (waiver eligible), 0 = repeat late payment
+INPUT first_late
+IF first_late != 0 AND first_late != 1 THEN
+    OUTPUT "First late payment must be 1 or 0"
+    STOP
+END IF
