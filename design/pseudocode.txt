@@ -1,0 +1,33 @@
+START loan_late_fee_calculator
+
+Constants and penalty tiers in %
+SET MIN_LOAN = 10000
+SET MAX_LOAN = 5000000
+SET MAX_DAYS = 365
+
+SET RATE_1_TO_7 = 2
+SET RATE_8_TO_30 = 5
+SET RATE_31_TO_90 = 10
+SET RATE_91_TO_365 = 20
+
+OUTPUT "SACCO Loan Late Penalty Calculator - Group G13"
+
+Grab inputs from the user and validate them
+INPUT instalment
+IF instalment < MIN_LOAN OR instalment > MAX_LOAN THEN
+    OUTPUT "Invalid instalment amount"
+    STOP
+END IF
+
+INPUT days_late
+IF days_late < 0 OR days_late > MAX_DAYS THEN
+    OUTPUT "Invalid days late"
+    STOP
+END IF
+
+1 = first time late (waiver eligible), 0 = repeat late payment
+INPUT first_late
+IF first_late != 0 AND first_late != 1 THEN
+    OUTPUT "First late payment must be 1 or 0"
+    STOP
+END IF

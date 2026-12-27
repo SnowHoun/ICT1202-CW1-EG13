@@ -1,0 +1,16 @@
+Name: Osira Emmason
+Reg. number: VU-BSF-2607-0860-EVE
+Role: Pseudocode Writer
+What I produced:
+Contributed the first half of the pseudocode for Case 22, Version D: SACCO Loans
+  (design/pseudocode.txt) using the course keywords (START, INPUT, IF... END IF, OUTPUT)
+- Defined all named constants for instalment limits (10,000 to 5,000,000 UGX),
+  days-late limits (0 to 365 days), and penalty rates (0%, 2%, 5%, 10%, 20%)
+- Drafted the startup banner and input prompts in the required order
+- Wrote the input validation checks to reject impossible values for instalment due,
+  days late, and first-late-payment code with clear error messages and no slip printed
+- Added personal test row 0 screenshot (tests/row0_Emmason.png)
+
+My main commits (short commit IDs):
+0ee8709 Add pseudocode for case 22 Version D
+17d0878 Add personal test row 0 screenshot for Emmason
