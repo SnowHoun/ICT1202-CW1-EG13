@@ -29,4 +29,15 @@ int main() {
         return 1;
     }
 return 0;
+
+   if (first_late == 1) {
+        waived = penalty;
+        charged = 0;
+    } else {
+        waived = 0;
+        charged = penalty;
+    }
+
+    
+    total_due = instalment + charged;
 }
