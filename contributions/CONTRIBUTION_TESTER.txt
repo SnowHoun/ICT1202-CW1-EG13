@@ -1,0 +1,10 @@
+Name: ssuuna Alex
+Reg.number: VU-BIT-2607-0942-EVE
+Role: Tester
+What I produced:
+
+compiled and executed loan _penalty.c using Dev-C++.
+Identified and corrected a compilation error in my local copy.
+conducted an initial test using UGX 100000 and zero days late.
+identified missing calculation and output results.
+documented the testing findings for the coding team.
