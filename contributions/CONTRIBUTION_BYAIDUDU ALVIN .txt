@@ -1,0 +1,9 @@
+Name: BYAIDUDU ALVIN 
+Reg.number: VU-BSF-2607-0715-EVE 
+Role: CODER 
+What I produced:
+ I AND KUTEESA 
+ - Created the base C source file (src/loan_penalty.c) with headers, variable declarations, program banner, user prompts, and strict sequential validation checks for instalment, days_late, and first_late.
+- Committed the initial working input/validation layer to the repository.
+- Captured my personal test row screenshot for the test evidence folder.
+My main commits (short commit IDs):
