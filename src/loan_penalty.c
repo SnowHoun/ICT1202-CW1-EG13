@@ -51,4 +51,13 @@ return 0;
     printf("Waived Amount:         %d UGX\n", waived);
     printf("Penalty Charged:       %d UGX\n", charged);
     printf("TOTAL DUE:             %d UGX\n", total_due);
+        if (days_late == 0) {
+        printf("Status:                Good standing - paid on time\n");
+    } else if (first_late == 1) {
+        printf("Status:                First-time waiver applied\n");
+    } else if (days_late > 90) {
+        printf("Status:                Escalation watch - severe arrears\n");
+    } else {
+        printf("Status:                Standard repeat late fee applied\n");
+    }
 }
