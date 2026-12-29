@@ -1,0 +1,17 @@
+Name: omunyambabazi cathaline
+Reg. number: VU-BIT-2607-1904-EVE
+Role: Problem Analysis 
+Part 1 - IPO Table
+What I produced:
+- Produced design/ipo_table.txt detailing the Input, Process, and Output specifications for the SACCO Loan Late Penalty Calculator.
+- Mapped out integer UGX inputs (instalment, days_late, first_late), calculation steps, and receipt outputs.
+- Captured my personal test row screenshot for the test evidence folder. 
+My main commits (short commit IDs):
+ a8e61e89       i created ipo table      
+  7c6be3         added process
+
+
+
+
+
+

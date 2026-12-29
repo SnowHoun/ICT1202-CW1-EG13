@@ -1,0 +1,24 @@
+Decision 1: How to store money amounts
+We chose: int, in whole shillings.
+We also considered: float.
+Why: UGX has no cents, and int avoids rounding errors on the slip.
+
+Decision 2: Validation structure
+We chose: Sequential if statements with early return / STOP.
+We also considered: Nested if statements or a loop.
+Why: Sequential checks keep the code flat and readable, and immediate early exit prevents further processing of invalid data.
+
+Decision 3: Range categorization structure
+We chose: if / else-if ladder.
+We also considered: switch cases.
+Why: switch in C operates best on discrete values, whereas our rates depend on continuous ranges bands like 1 to 7 days.
+
+Decision 4: Handling the first-time waiver
+We chose: Post-calculation split (if (first_late == 1)).
+We also considered: Applying the waiver directly within the rate-selection block.
+Why: Calculating the full penalty first keeps the rate logic pure and makes the waiver step explicit, facilitating a clearer receipt breakdown showing both the waiver and the final charged amount.
+
+Decision 5: Extension implementation
+We chose: Deterministic receipt number and status summary string.
+We also considered: Printing a static message.
+Why: A dynamic receipt number adds auditability for the SACCO, and the status note provides immediate context on the member's account standing.

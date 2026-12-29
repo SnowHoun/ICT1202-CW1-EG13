@@ -1,0 +1,85 @@
+START loan_late_fee_calculator
+
+Constants and penalty tiers in %
+SET MIN_LOAN = 10000
+SET MAX_LOAN = 5000000
+SET MAX_DAYS = 365
+
+SET RATE_1_TO_7 = 2
+SET RATE_8_TO_30 = 5
+SET RATE_31_TO_90 = 10
+SET RATE_91_TO_365 = 20
+
+OUTPUT "SACCO Loan Late Penalty Calculator - Group G13"
+
+Grab inputs from the user and validate them
+INPUT instalment
+IF instalment < MIN_LOAN OR instalment > MAX_LOAN THEN
+    OUTPUT "Invalid instalment amount"
+    STOP
+END IF
+
+INPUT days_late
+IF days_late < 0 OR days_late > MAX_DAYS THEN
+    OUTPUT "Invalid days late"
+    STOP
+END IF
+
+1 = first time late (waiver eligible), 0 = repeat late payment
+INPUT first_late
+IF first_late != 0 AND first_late != 1 THEN
+    OUTPUT "First late payment must be 1 or 0"
+    STOP
+END IF
+
+ELSE IF days_late <= 0 THEN
+    rate = 0
+ELSE IF days_late <= 7 THEN
+    rate = RATE_1_TO_7
+ELSE IF days_late <= 30 THEN
+    rate = RATE_8_TO_30
+ELSE IF days_late <= 90 THEN
+    rate = RATE_31_TO_90
+ELSE
+    rate = RATE_91_TO_365
+END IF
+
+Raw penalty before any waiver (whole UGX)
+penalty = instalment * rate / 100
+
+First-timers get a waiver, repeaters pay the fee
+IF first_late == 1 THEN
+    waived = penalty
+    charged = 0
+ELSE
+    waived = 0
+    charged = penalty
+END IF
+
+Final bill for this instalment
+total_due = instalment + charged
+
+git commit -m "added deterministic receipt number for audit trail"
+receipt_no = (instalment / 1000) * 10000 + (days_late * 10) + first_late
+
+Extension 2: Account status summary
+IF days_late == 0 THEN
+    status = "Good standing - paid on time"
+ELSE IF first_late == 1 THEN
+    status = "First-time waiver applied - monitor next cycle"
+ELSE IF days_late > 90 THEN
+    status = "Escalation watch - overdue more than 90 days"
+ELSE
+    status = "Repeat late payment - penalty charged"
+END IF
+
+Print the slip
+OUTPUT "Receipt No: RCP-", receipt_no
+OUTPUT "Instalment: ", instalment
+OUTPUT "Penalty before waiver: ", penalty
+OUTPUT "Waived: ", waived
+OUTPUT "Penalty charged: ", charged
+OUTPUT "Total due: ", total_due
+OUTPUT "Status: ", status
+
+END
