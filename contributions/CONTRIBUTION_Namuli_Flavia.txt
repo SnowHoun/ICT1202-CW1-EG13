@@ -1,0 +1,11 @@
+Name: NAMULI FLAVIA
+Reg. number: VU-BIT-2601-1048-EVE
+Role: Flowchart Designer Part 2
+What I produced:
+- Pulled the Microsoft Word flowchart document created by Benard and completed the second half, covering the five penalty tier branches, penalty formula, first-late waiver decision, extensions, receipt output, and END node.
+- Committed the completed flowchart document to the repository.
+- Captured my personal test row screenshot for the test evidence folder.
+My main commits (short commit IDs): 
+41851183     Completed flow chart
+a68f3b0c      Deleted incomplete flow chart and Completed it
+   
