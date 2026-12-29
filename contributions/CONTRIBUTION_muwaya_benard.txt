@@ -1,0 +1,23 @@
+Name: Muwaya Benard
+Reg. number: VU-DIT-2607-1646-EVE
+Role: Flow Chart Designer
+
+What I produced:
+Created the SACCO Loans flow chart file (flow_chart.docx) for
+ICT1202-CW1-EG13.
+
+ Designed the START terminal and constants/penalty tiers block
+  Min_Loans = 10,000, Max_Loans = 5,000,000, max_days = 365,
+  Rates = 0%, 2%, 5%, 10%, 20%.
+  Added the installment input step and decision diamond checking the
+  valid range (10,000 to 5,000,000), with the invalid amount output
+  and STOP terminal.
+ Added the days late input step and decision diamond checking the
+  valid range (0 to 365 days), with the invalid days output and STOP.
+ Added the first_late input step and decision diamond checking for
+  0 or 1, with the invalid output ("Must be 1 or 0") and STOP.
+ Connected the valid path to the "Continue to part two" terminal
+  for the loan/penalty calculation stage.
+
+My main commits (short commit IDs)
+a0e069b Add flow_chart.docx

@@ -1,0 +1,9 @@
+Name: Ssuuna Alex
+Reg.number: VU-BIT-2607-0492-EVE
+Role: Tester and documenter(part 2- design decisions and group tests)
+What I produced:
+
+Executed and captured screenshot evidence for 3 mandatory group test cases (rows 3to 5).
+Created and populated design/ DESIGN_DECISIONS.txt documenting the five core design decisions in the required academic format.
+Executed and captured screenshot evidence for the remaining 4 mandatory group test cases (rows 6 to 9) to complete the 10-row test suite ( or coordinated with the third tester).
+captured my personal test row screenshot for the test evidence folder.

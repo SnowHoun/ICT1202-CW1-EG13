@@ -1,0 +1,10 @@
+Name: SSEMATIMBA FAHAD
+Reg. number: VU-BIT-2607-2068-EVE
+Role: Problem Analysis (Part 2 - Version Rules)
+What I produced:
+- Produced rules for version D in analysis/ipo_and_rules.txt documenting the validation bounds, penalty rate bands (0%, 2%, 5%, 10%, 20%), and first-time waiver policy.
+- Documented the exact rule set used by the coders and testers.
+- Captured my personal test row screenshot for the test evidence folder.
+My main commits (short commit IDs):
+ 7b5ed0c8     added validation rules
+ 93c73394c    added time band penalty rules and waiver policy rules
