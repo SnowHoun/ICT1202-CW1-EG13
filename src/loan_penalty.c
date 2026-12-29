@@ -16,24 +16,17 @@ int main() {
         printf("Invalid instalment amount. Program exiting.\n");
         return 1;
     }
-
-
-
-
+    
     printf("Enter days late (0 - 365): ");
     if (scanf("%d", &days_late) != 1 || days_late < 0 || days_late > 365) {
         printf("Rejected, Days late must be a whole number from 0 to 365 days. No slip is printed.\n");
         return 1;
     }
 
-
-
-
-
     printf("Is this the first late payment? (1=yes, 0=no): ");
     if (scanf("%d", &first_late) != 1 || (first_late != 0 && first_late != 1)) {
         printf("Rejected: Member's first late payment must be 1 or 0. No slip is printed.\n");
         return 1;
     }
-return o;
+return 0;
 }
