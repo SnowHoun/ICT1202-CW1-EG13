@@ -1,0 +1,11 @@
+Name: KIWEEWA ANGEL
+Reg_number: VU-BIT-2607-3498-EVE
+Role: Tester & Documenter Part 2 - README.txt & Group Tests
+What I produced:
+- Executed and captured screenshot evidence for 3 group test cases rows 6 to 9.
+- Created and populated README.txt with repository metadata, team roster, project structure, extension descriptions, design decision summary, and gcc compilation instructions.
+- Captured my personal test row screenshot for the test evidence folder.
+My main commits (short commit IDs): 
+c6abdf1   add test row0.png
+93f474a   add personal test image
+f645e972c  Modified README.txt
