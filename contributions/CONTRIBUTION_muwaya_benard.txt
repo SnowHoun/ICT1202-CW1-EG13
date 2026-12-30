@@ -21,3 +21,4 @@ ICT1202-CW1-EG13.
 
 My main commits (short commit IDs)
 a0e069b Add flow_chart.docx
+8340fb2 Add my personal test
