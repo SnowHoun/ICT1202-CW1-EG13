@@ -29,4 +29,26 @@ int main() {
         return 1;
     }
 return 0;
+
+   if (first_late == 1) {
+        waived = penalty;
+        charged = 0;
+    } else {
+        waived = 0;
+        charged = penalty;
+    }
+
+    
+    total_due = instalment + charged;
+
+      // 9. Print Receipt Slip
+    printf("\n--- PAYMENT RECEIPT ---\n");
+    printf("Receipt Number:        RCP-%d\n", receipt_no);
+    printf("Days Late Band:        %d days\n", days_late);
+    printf("Penalty Rate:          %d%%\n", rate);
+    printf("Instalment Due:        %d UGX\n", instalment);
+    printf("Penalty Before Waiver: %d UGX\n", penalty);
+    printf("Waived Amount:         %d UGX\n", waived);
+    printf("Penalty Charged:       %d UGX\n", charged);
+    printf("TOTAL DUE:             %d UGX\n", total_due);
 }

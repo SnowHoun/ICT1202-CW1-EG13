@@ -1,4 +1,4 @@
-Name: Member 11
+Name: Ssuuna Alex
 Reg.number: VU-BIT-2607-0492-EVE
 Role: Tester and documenter(part 2- design decisions and group tests)
 What I produced:
