@@ -6,3 +6,5 @@ What I produced:
 - Committed the initial working input/validation layer to the repository.
 - Captured my personal test row screenshot for the test evidence folder.
 My main commits (short commit IDs):
+ 26acef4       added input dayslate, input first time lateflag
+ 1bc6d6ed1       added variables
