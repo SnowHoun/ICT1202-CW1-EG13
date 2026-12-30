@@ -1,14 +1,20 @@
 Name: OBARI MARK MORRIS
 Reg. number: VU-DIT-2607-4303-EVE
 Role: Pseudocode Writer (Part 2)
-What I produced:
 
-Contribution Summary – SACCO Loans Pseudocode (Case 22, Version D)
-- Implemented the penalty calculation logic based on the number of days an instalment payment is late, applying the correct penalty rate for each overdue period (0%, 2%, 5%, 10%, or 20%).
-- Calculated the raw penalty amount before applying any waiver, using the instalment amount and the applicable penalty rate.
-- Implemented the first-time late-payment waiver logic, ensuring first-time defaulters receive a full penalty waiver while repeat late payers are charged the applicable penalty.
-- Calculated the final amount due by adding the charged penalty to the original instalment amount.
-- Added a deterministic receipt number generation mechanism using the instalment amount, days late, and first-late-payment code to support receipt identification and audit tracking.
-- Implemented the account status summary to classify SACCO members based on their payment behaviour, including good standing, first-time waiver, repeat late payment, and escalation watch for payments overdue by more than 90 days.
-- Added the receipt printing section to display the receipt number, instalment amount, penalty before waiver, waived amount, penalty charged, total amount due, and account status.
-- Completed the pseudocode termination using the END keyword.
+What I produced:
+- Completed the second half of design/pseudocode.txt covering penalty rate band selection, base penalty calculation, waiver policy logic, total due calculation, extensions, and receipt output formatting.
+- Pushed the finished pseudocode file to the repository.
+- Captured my personal test row screenshot for the test evidence folder.
+My main commits (short commit IDs):
+ 3f816f5b4 Created the Read Me file
+ 85fa2f7 added penalty rate, within the pseudocode
+ 90055d8 Added my personal test for row3
+ Added my personal second test for row3, when its the first late payment.
+
+
+
+
+
+
+
