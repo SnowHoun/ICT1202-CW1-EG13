@@ -10,7 +10,7 @@ Team Roster (11 Members)
 2. OSIRA EMMASON  Reg: VU-BSF-2607-0860-EVE  Role: Pseudocode writer
 3. OKII INNOCENT   Reg: VU-BIT-2611-1182-EVE   Role: Tester and Documenter
 4. KIWEEWA ANGEL   Reg: VU-BIT-2607-3498-EVE  Role: Coder
-5. BYAIDUDU ALVIN Reg: VU-  Role: Coder
+5. BYAIDUDU ALVIN Reg: VU-BSF-2607-0715-EVE  Role: Coder
 6. NAMULI FLAVIA   Reg: VU-BIT-2607-1048-EVE  Role: Flowchart Designer
 7. SSUUNA ALEX   Reg: VU-BIT-2607-0492-EVE  Role: Tester and Documenter
 8. SSEMATIMBA FAHAD   Reg: VU-BIT-2607-2068-EVE  Role: Problem Analyst
@@ -25,7 +25,7 @@ contributions/
 -----member contributions-------------
 tests/
 ---tests by testers-------
----member tests ----------
+---individual tests ----------
 design/
   ipo_table.txt
   rules.txt
