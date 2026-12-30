@@ -8,3 +8,4 @@ What I produced:
 My main commits (short commit IDs):
  26acef4       added input dayslate, input first time lateflag
  1bc6d6ed1       added variables
+ 40faef7      did my personal test
