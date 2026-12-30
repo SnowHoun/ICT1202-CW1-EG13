@@ -1,12 +1,13 @@
 Name: Ssuuna Alex
 Reg.number: VU-BIT-2607-0492-EVE
-Role: Tester and documenter(part 2- design decisions and group tests)
+Role: Tester and documenter part 2- design decisions and group tests
 What I produced:
-
-Executed and captured screenshot evidence for 3 mandatory group test cases (rows 3to 5).
-Created and populated design/ DESIGN_DECISIONS.txt documenting the five core design decisions in the required academic format.
-Executed and captured screenshot evidence for the remaining 4 mandatory group test cases (rows 6 to 9) to complete the 10-row test suite ( or coordinated with the third tester).
-captured my personal test row screenshot for the test evidence folder.
+Executed and captured screenshot evidence for 3 mandatory group test cases row0 to row2.
+Created and populated design/DESIGN_DECISIONS.txt documenting the five core design decisions in the required academic format.
+Captured my personal test row screenshot for the test evidence folder.
 Organized my three personal test screenshots in the tests folder.
-Renamed the screenshots to identify my test evidence.
-Updated the project files and prepared them for the main GitHub commit.
+Updated the project files and prepared them for the main GitHub commit. 
+My main commits (short commit IDs):
+cce9d84d6a   add my personal test
+86f900    Update contribution details for Ssuuna Alex
+58f86a6   Update contribution details for Ssuuna Alex
