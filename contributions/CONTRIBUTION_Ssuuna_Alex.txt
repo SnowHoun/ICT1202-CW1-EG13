@@ -7,3 +7,6 @@ Executed and captured screenshot evidence for 3 mandatory group test cases (rows
 Created and populated design/ DESIGN_DECISIONS.txt documenting the five core design decisions in the required academic format.
 Executed and captured screenshot evidence for the remaining 4 mandatory group test cases (rows 6 to 9) to complete the 10-row test suite ( or coordinated with the third tester).
 captured my personal test row screenshot for the test evidence folder.
+Organized my three personal test screenshots in the tests folder.
+Renamed the screenshots to identify my test evidence.
+Updated the project files and prepared them for the main GitHub commit.
