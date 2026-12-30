@@ -10,7 +10,9 @@ Contributed the first half of the pseudocode for Case 22, Version D: SACCO Loans
 - Wrote the input validation checks to reject impossible values for instalment due,
   days late, and first-late-payment code with clear error messages and no slip printed
 - Added personal test row 0 screenshot (tests/row0_Emmason.png)
+- Re-ran the test and updated tests/row0_Emmason.png using src/loan_penalty.c
 
 My main commits (short commit IDs):
 0ee8709 Add pseudocode for case 22 Version D
 17d0878 Add personal test row 0 screenshot for Emmason
+72d5141 Update Emmason test screenshot using src/loan_penalty.c
