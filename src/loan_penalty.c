@@ -1,7 +1,6 @@
 #include <stdio.h>
 
 int main() {
-    // Variable declarations
     int instalment = 0;
     int days_late = 0;
     int first_late = 0;
