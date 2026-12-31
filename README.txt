@@ -2,7 +2,7 @@ SACCO Loan Late Penalty Calculator - Group G13
 
 Repository URL: https://github.com/SnowHoun/ICT1202-CW1-EG13
 Release Tag:    cw1-final
-Commit ID:      _______________________________________________
+Commit ID:      20e90cd0732f868a8bd881f728285f9d68cf899e
 Case 22 and Version D
 
 Team Roster (11 Members)
